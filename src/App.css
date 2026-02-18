@@ -1,0 +1,177 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Main App */
+.app {
+  background: #fdf6f9;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Header */
+.header {
+  background: linear-gradient(90deg, #7b2ff7, #f107a3);
+  color: white;
+  padding: 18px 30px;
+  font-size: 20px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* Logo */
+.logo {
+  width: 50px;
+  height: 50px;
+  border-radius: 12px;
+  object-fit: cover;
+  background: white;
+  padding: 5px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+/* Section spacing */
+.section {
+  height: 25px;
+}
+
+/* Table */
+table {
+  width: 90%;
+  margin: auto;
+  border-collapse: collapse;
+  background: white;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 8px 20px rgba(123, 47, 247, 0.1);
+}
+
+thead {
+  background: #f3e8ff;
+}
+
+th {
+  padding: 14px;
+  text-align: left;
+  color: #5a189a;
+  font-weight: 600;
+}
+
+td {
+  padding: 14px;
+  border-top: 1px solid #f1e6ff;
+  color: #444;
+}
+
+tr {
+  transition: 0.3s;
+}
+
+tr:hover {
+  background: #fff0fa;
+  cursor: pointer;
+  transform: scale(1.01);
+}
+
+.clickable {
+  color: #9d4edd;
+  font-weight: 500;
+}
+
+/* Footer */
+.footer {
+  margin-top: auto;
+  background: #ffe5ec;
+  text-align: center;
+  padding: 15px;
+  font-size: 14px;
+  color: #6a0572;
+}
+
+/* Overlay */
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(123, 47, 247, 0.3);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Popup */
+.popup {
+  background: #ffffff;
+  width: 420px;
+  border-radius: 20px;
+  padding: 25px;
+  box-shadow: 0 15px 35px rgba(123, 47, 247, 0.25);
+  animation: fadeIn 0.3s ease-in-out;
+}
+
+/* Popup Header */
+.popupHeader {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.popupHeader button {
+  background: #ff4d6d;
+  border: none;
+  color: white;
+  padding: 6px 14px;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.popupHeader button:hover {
+  background: #c9184a;
+}
+
+/* Popup Content */
+.popupSection p {
+  display: flex;
+  justify-content: space-between;
+  margin: 10px 0;
+  font-size: 14px;
+}
+
+.popupSection span:first-child {
+  font-weight: 600;
+  color: #5a189a;
+}
+
+.popupSection span:last-child {
+  color: #555;
+  text-align: right;
+  max-width: 60%;
+}
+
+/* Animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
